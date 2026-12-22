@@ -9,7 +9,10 @@ Local development environment for **The Bank**.
 
 ## Quick start
 ```bash
-./bootstrap.sh            # clone all repos next to this one + create ../go.work
+git clone https://github.com/danilgugu/the-bank.git
+cd the-bank
+./bootstrap.sh            # clone all repos into this folder + create go.work
+cd the-bank-dev-env
 docker compose up -d      # Postgres (databases: identity, ledger, transfers, fx) + NATS JetStream
 ```
 
