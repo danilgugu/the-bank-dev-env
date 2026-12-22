@@ -1,6 +1,6 @@
 # the-bank-dev-env
 
-Local development environment for **The Bank**.
+Local development environment for [**The Bank**](https://github.com/danilgugu/the-bank).
 
 ## Prerequisites
 - Go (see each service's `go.mod`)
