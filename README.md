@@ -20,5 +20,5 @@ Postgres runs at `postgres://thebank:thebank@localhost:5432/<db>`. NATS runs at 
 
 ## Cross-repo development rules
 - `../go.work` points services at your local checkouts of `the-bank-go-kit` and `the-bank-contracts`. It is **never committed**.
-- **Never commit `replace` directives** in a service `go.mod`. CI resolves tagged versions only and rejects `replace` (ADR-0002).
+- **Never commit `replace` directives** in a service `go.mod`. CI resolves tagged versions only and rejects `replace`.
 - Release order for cross-cutting changes: contracts → go-kit → services.
